@@ -1,6 +1,7 @@
 # My Linux Journey
 
-Its 23rd December and ive just completed my first linux course.This is to cement my capabilitiy to land a Linux/sysadmin/cloudops/devops role.
+Its 23rd December and i've just completed my first linux course.
+This is to cement my capabilitiy to land a Linux/sysadmin/cloudops/devops role.
 
 # What I'm studying now.
 -Just finished Linux unhatched by CISCO
